@@ -1,0 +1,12 @@
+{
+  "skill_id": "yao-geo-page-blueprint",
+  "reviewed_at": "2026-08-21T03:03:25.227596+00:00",
+  "passed": true,
+  "issues": [],
+  "files": {
+    "markdown": "deliverables/yao-geo-page-blueprint.md",
+    "html": "deliverables/yao-geo-page-blueprint.html",
+    "docx": "deliverables/yao-geo-page-blueprint.docx",
+    "pdf": "deliverables/yao-geo-page-blueprint.pdf"
+  }
+}
