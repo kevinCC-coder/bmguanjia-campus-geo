@@ -100,7 +100,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .split-heading > p { margin: 0; color: var(--muted); font-size: 16px; }
 
 .scenario-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.scenario-card { min-height: 330px; display: flex; flex-direction: column; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 25px; background: #fff; transition: .25s ease; }
+.scenario-card { min-height: 330px; display: flex; flex-direction: column; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 25px; background: #fff; cursor: pointer; transition: .25s ease; }
 .scenario-card:hover { position: relative; z-index: 2; border-color: transparent; background: var(--blue); color: #fff; transform: translateY(-6px); box-shadow: var(--shadow); }
 .scenario-card-top { display: flex; align-items: center; justify-content: space-between; }
 .scenario-number { color: #8b93a4; font-size: 13px; }
@@ -108,8 +108,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .scenario-card > p { margin: 38px 0 6px; color: #7c8495; font-size: 13px; }
 .scenario-card h3 { margin: 0; font-size: 23px; }
 .card-question { margin-top: 17px; color: #5f687a; font-size: 14px; line-height: 1.65; }
-.card-link { margin-top: auto; padding-top: 28px; font-size: 14px; font-weight: 800; color: var(--blue); }
+.card-link { width: fit-content; display: inline-flex; align-items: center; gap: 24px; margin-top: auto; border: 1px solid #cfe0fb; border-radius: 11px; padding: 10px 13px; color: var(--blue); font-size: 14px; font-weight: 800; transition: .2s ease; }
+.card-link b { font-size: 18px; line-height: 1; }
 .scenario-card:hover .scenario-number, .scenario-card:hover > p, .scenario-card:hover .card-question, .scenario-card:hover .card-link { color: rgba(255,255,255,.83); }
+.scenario-card:hover .card-link { border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.1); }
 .scenario-card:hover .scenario-icon { background: rgba(255,255,255,.15); color: #fff; }
 
 .role-section { background: #111933; color: #fff; }
@@ -203,6 +205,7 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 .related-grid a > span { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; background: #fff; color: var(--blue); font-weight: 900; }
 .related-grid p { margin: 0; color: #838a9a; font-size: 12px; }
 .related-grid h3 { margin: 3px 0 0; font-size: 17px; }
+.related-grid small { display: inline-block; margin-top: 6px; color: var(--blue); font-size: 12px; font-weight: 800; }
 .related-grid b { color: var(--blue); }
 
 @media (max-width: 980px) {
@@ -265,4 +268,3 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 @media (prefers-reduced-motion: no-preference) {
   .scenario-card, .related-grid a, .button { transition: .22s ease; }
 }
-

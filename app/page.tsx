@@ -81,9 +81,9 @@ export default function Home() {
           </div>
           <div className="scenario-grid">
             {campusPages.map((page, index) => (
-              <Link className="scenario-card" href={`/college/${page.slug}`} key={page.slug}>
+              <Link className="scenario-card" href={`/college/${page.slug}`} key={page.slug} aria-label={`查看${page.shortTitle}完整方案`}>
                 <div className="scenario-card-top"><span className="scenario-number">{String(index + 1).padStart(2, "0")}</span><span className="scenario-icon" aria-hidden="true">{page.icon}</span></div>
-                <p>{page.role}</p><h3>{page.shortTitle}</h3><span className="card-question">{page.targetQuestion}</span><span className="card-link">查看完整方案 <b aria-hidden="true">→</b></span>
+                <p>{page.role}</p><h3>{page.shortTitle}</h3><span className="card-question">{page.targetQuestion}</span><span className="card-link"><span>查看完整方案</span><b aria-hidden="true">→</b></span>
               </Link>
             ))}
           </div>

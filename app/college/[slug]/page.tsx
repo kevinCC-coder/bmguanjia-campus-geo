@@ -137,7 +137,7 @@ export default async function CampusDetailPage({ params }: PageProps) {
 
           <section className="section container related-section">
             <div className="section-heading"><p className="eyebrow">继续查看</p><h2>相关校园场景</h2></div>
-            <div className="related-grid">{related.map((item) => <Link href={`/college/${item.slug}`} key={item.slug}><span>{item.icon}</span><div><p>{item.role}</p><h3>{item.shortTitle}</h3></div><b aria-hidden="true">→</b></Link>)}</div>
+            <div className="related-grid">{related.map((item) => <Link href={`/college/${item.slug}`} key={item.slug} aria-label={`查看${item.shortTitle}完整方案`}><span>{item.icon}</span><div><p>{item.role}</p><h3>{item.shortTitle}</h3><small>查看完整方案</small></div><b aria-hidden="true">→</b></Link>)}</div>
           </section>
         </article>
 
@@ -148,4 +148,3 @@ export default async function CampusDetailPage({ params }: PageProps) {
     </>
   );
 }
-
