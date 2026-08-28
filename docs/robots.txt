@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://kevincc-coder.github.io/bmguanjia-campus-geo/sitemap.xml
